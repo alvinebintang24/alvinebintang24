@@ -13,7 +13,7 @@
 Saya membangun aplikasi web end-to-end — dari ide, antarmuka, sampai deploy — dan proyek Web3 di BNB Smart Chain.
 Kebanyakan dibangun bersama AI agent sebagai partner coding: saya yang pegang arah dan keputusan, agent yang bantu eksekusi.
 
-- 🔭 Sedang membangun: **PawCats** (koleksi NFT BSC) & **VinkyWeb** (jasa pembuatan website)
+- 🔭 Sedang membangun: **PawCats** (koleksi NFT BSC), **SuntikSMM** (panel SMM) & **VinkyWeb** (jasa pembuatan website)
 - 🌱 Fokus belajar: smart contract, otomasi, dan sistem AI agent
 - 🎯 Prinsip: proyek kecil yang **selesai dan bisa dipakai**, bukan sekadar demo
 
@@ -45,6 +45,8 @@ Kebanyakan dibangun bersama AI agent sebagai partner coding: saya yang pegang ar
 ## 🚀 Proyek unggulan
 
 - **PawCats** — Koleksi NFT di BSC (Fase 1 sold out, Fase 2 live) + token PAW dan marketplace sendiri. Kontrak terverifikasi Sourcify: [pawcats-contracts](https://github.com/alvinebintang24/pawcats-contracts)
+- **SuntikSMM** — Panel SMM full-stack (Node.js): katalog layanan real-time dari API provider, deposit QRIS, sistem saldo & refund otomatis, API reseller v2, dan panel admin. Live: [suntiksmm.onrender.com](https://suntiksmm.onrender.com)
+- **Kantor AI** — Platform kantor AI: 50 pekerja AI dalam 9 divisi dengan mesin Astra dan 10 desain kantor virtual.
 - **Hash Nonce** — NFT puzzle ERC-721 dengan mining proof-of-work (keccak256) dan pasar internal.
 - **VinkyWeb** — Brand jasa freelance: pembuatan website + desain banner & konten sosial media.
 - **NgejedogBetta** — Website penjualan ikan cupang: katalog, filter, keranjang, dan checkout lewat WhatsApp.
@@ -67,7 +69,7 @@ Kebanyakan dibangun bersama AI agent sebagai partner coding: saya yang pegang ar
 ## 📫 Kontak
 
 - GitHub: [@alvinebintang24](https://github.com/alvinebintang24)
-- X: [@layladwist](https://x.com/layladwist)
+- X: [@akbarmaulanax1](https://x.com/akbarmaulanax1)
 - make.fun: [@vinkyboysz](https://make.fun)
 - Lokasi: Indonesia
 
